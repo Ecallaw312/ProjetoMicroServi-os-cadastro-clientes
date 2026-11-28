@@ -1,0 +1,19 @@
+# Configurações locais e segredos
+.env
+.env.*
+!.env.example
+
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependências e arquivos gerados (caso sejam adicionados futuramente)
+/vendor/
+/node_modules/

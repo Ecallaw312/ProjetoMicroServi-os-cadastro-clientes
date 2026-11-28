@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultar Clientes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="marca">Clientes</div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="cadastrar.html">Cadastrar</a>
+            <a class="ativo" href="consultar.html">Consultar / Excluir</a>
+            <a href="atualizar.html">Atualizar</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="painel amplo">
+            <h1>Clientes cadastrados</h1>
+            <p class="subtitulo">Pesquise por nome, telefone ou e-mail. Você também pode excluir um registro.</p>
+            <div class="busca"><input type="search" id="pesquisa" placeholder="Digite para pesquisar..."><button class="botao principal" id="btnPesquisar">Pesquisar</button><button class="botao secundario" id="btnLimpar">Limpar</button></div>
+            <div class="tabela-responsiva">
+                <table>
+                    <thead><tr><th>ID</th><th>Nome</th><th>Endereço</th><th>Telefone</th><th>E-mail</th><th>Ação</th></tr></thead>
+                    <tbody id="listaClientes"><tr><td colspan="6" class="vazio">Carregando...</td></tr></tbody>
+                </table>
+            </div>
+            <div id="mensagem" class="mensagem" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer>Projeto acadêmico • Cadastro de Clientes</footer>
+    <script src="js/consultar.js"></script>
+</body>
+</html>

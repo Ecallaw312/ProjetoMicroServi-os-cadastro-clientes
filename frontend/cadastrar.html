@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Cliente</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="marca">Clientes</div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a class="ativo" href="cadastrar.html">Cadastrar</a>
+            <a href="consultar.html">Consultar / Excluir</a>
+            <a href="atualizar.html">Atualizar</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="painel">
+            <h1>Cadastrar cliente</h1>
+            <p class="subtitulo">Preencha os dados abaixo para adicionar um cliente.</p>
+            <form id="formCadastro">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" maxlength="100" required>
+                <label for="endereco">Endereço</label>
+                <input type="text" id="endereco" name="endereco" maxlength="100" required>
+                <label for="telefone">Telefone</label>
+                <input type="text" id="telefone" name="telefone" maxlength="20" required>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" maxlength="100" required>
+                <div class="acoes"><button class="botao principal" type="submit">Cadastrar</button><button class="botao secundario" type="reset">Limpar</button></div>
+            </form>
+            <div id="mensagem" class="mensagem" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer>Projeto acadêmico • Cadastro de Clientes</footer>
+    <script src="js/cadastrar.js"></script>
+</body>
+</html>
